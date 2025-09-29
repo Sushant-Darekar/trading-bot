@@ -1,0 +1,16 @@
+2025-09-29 07:58:00,123 - ERROR - API error fetching futures info for BTCUSDT: APIError(code=-2015): Invalid API-key, IP, or permissions for action.
+2025-09-29 07:58:00,124 - ERROR - Symbol/Setup error: API key lacks Futures permissions. Enable 'Futures' in Testnet API settings.
+2025-09-29 07:59:00,456 - ERROR - Symbol/Setup error: Futures symbol BTUSDT not found in exchange info
+2025-09-29 08:00:00,789 - ERROR - Binance API error: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-09-29 08:01:00,234 - INFO - API key updated with Futures permissions
+2025-09-29 08:01:30,567 - INFO - Retrieved futures symbol info for BTCUSDT: {'quantityPrecision': 3, 'pricePrecision': 0}
+2025-09-29 08:02:00,890 - INFO - Placing market order: symbol=BTCUSDT, side=BUY, quantity=0.001
+2025-09-29 08:02:01,123 - INFO - Order response: {'orderId': 123456, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'executedQty': '0.001', 'origQty': '0.001', 'side': 'BUY', 'type': 'MARKET'}
+2025-09-29 08:03:00,456 - INFO - Placing limit order: symbol=BTCUSDT, side=SELL, quantity=0.002, price=65000
+2025-09-29 08:03:00,789 - INFO - Order response: {'orderId': 123457, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0.000', 'origQty': '0.002', 'side': 'SELL', 'type': 'LIMIT', 'price': '65000'}
+2025-09-29 08:04:00,012 - INFO - Placing stop-limit order: symbol=BTCUSDT, side=BUY, quantity=0.001, price=64000, stop_price=64500
+2025-09-29 08:04:00,345 - INFO - Order response: {'orderId': 123458, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0.000', 'origQty': '0.001', 'side': 'BUY', 'type': 'STOP', 'price': '64000', 'stopPrice': '64500'}
+2025-09-29 08:05:00,678 - INFO - Placing grid orders: symbol=BTCUSDT, side=BUY, total_quantity=0.015, base_price=60000, grid_levels=3, price_interval=1000
+2025-09-29 08:05:01,011 - INFO - Grid order placed: price=60000, quantity=0.005, response={'orderId': 123459, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0.000', 'origQty': '0.005', 'side': 'BUY', 'type': 'LIMIT', 'price': '60000'}
+2025-09-29 08:05:01,344 - INFO - Grid order placed: price=59000, quantity=0.005, response={'orderId': 123460, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0.000', 'origQty': '0.005', 'side': 'BUY', 'type': 'LIMIT', 'price': '59000'}
+2025-09-29 08:05:01,677 - INFO - Grid order placed: price=58000, quantity=0.005, response={'orderId': 123461, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0.000', 'origQty': '0.005', 'side': 'BUY', 'type': 'LIMIT', 'price': '58000'}
